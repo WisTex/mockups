@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WisTex Catalyst — Scott M. Stolz">
+<title>WisTex Catalyst — Scott M. Stolz</title>
+<link href="https://cdn.jsdelivr.net/npm/@tabler/core@1.4.0/dist/css/tabler.min.css" rel="stylesheet">
+<link href="./site.css" rel="stylesheet">
+</head>
+<body>
+<div class="page">
+<header class="navbar navbar-expand-md d-print-none" aria-label="Site navigation"><div class="container-xl">
+<a class="navbar-brand fw-semibold text-decoration-none" href="./index.html">Scott M. Stolz</a>
+<div class="navbar-nav flex-row order-md-last align-items-center gap-2"><a href="https://github.com/WisTex" class="nav-link d-none d-sm-inline-flex" target="_blank" rel="noopener noreferrer">WisTex</a><button id="theme-toggle" class="btn btn-ghost-secondary btn-icon" type="button" aria-label="Toggle light and dark mode" title="Toggle theme">◐</button></div>
+<button class="navbar-toggler ms-auto me-2" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu" aria-controls="site-menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<nav class="collapse navbar-collapse" id="site-menu" aria-label="Primary"><ul class="navbar-nav ms-md-4"><li class="nav-item"><a class="nav-link"  href="./index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="./projects.html">Projects</a></li>
+<li class="nav-item"><a class="nav-link"  href="./experience.html">Professional Experience</a></li>
+<li class="nav-item"><a class="nav-link"  href="./contact.html">Contact</a></li></ul></nav>
+</div></header>
+<main class="page-wrapper"><div class="page-body"><div class="container-xl">
+<div class="mb-3"><a href="./projects.html">← All projects</a></div><section class="content-page"><div class="card"><div class="card-body prose"><h1 class="h1 mb-3">WisTex Catalyst</h1>
+<p><em>Reusable task, project, and workflow capabilities for different applications</em></p>
+<p><strong>Status: Active development</strong></p>
+<h2 class="h2 mt-4 mb-3">About the Project</h2>
+<p>WisTex Catalyst is a modular software system I'm developing to help different applications manage tasks, projects, action items, and workflows without each having to build those capabilities independently.</p>
+<p>The idea is to create a common foundation that can serve very different purposes. A content management system, for example, might use Catalyst to assign editorial tasks, coordinate reviews, and manage approval workflows directly alongside the content being developed. The same approach can support workflows in a knowledge management system.</p>
+<p>A client portal might use Catalyst differently: showing project progress, requesting materials from clients, and coordinating the work needed to complete a project. Each application can present the functionality appropriate to its users while drawing on reusable underlying capabilities.</p>
+<h2 class="h2 mt-4 mb-3">How It Started</h2>
+<p>Catalyst grew out of WisTex Planner, a personal information management application I built to bring together daily activities, projects, recurring responsibilities, and financial information.</p>
+<p>As I began developing websites with different needs, I realized that the Planner's task and project-management structures could be useful far beyond the original application. My plans for knowledge management and content management had also included integrated task management and workflows from the beginning.</p>
+<p>Creating separate versions of the same functionality for every website would have meant maintaining multiple codebases and database schemas. Instead, I decided to develop configurable components and a common data model that could be reused across applications, with specialized functionality added where needed.</p>
+<h2 class="h2 mt-4 mb-3">My Approach</h2>
+<p>I design Catalyst around modularity, interoperability, and flexibility. It is intended to offer its own interfaces as well as APIs that other websites, applications, and AI agents can use.</p>
+<p>The longer-term vision includes collaboration across systems and federated task exchange. Compatible data structures and interfaces should make it easier for independently deployed applications to coordinate work without requiring them all to use one shared database or the same user interface.</p>
+<h2 class="h2 mt-4 mb-3">Where Things Stand</h2>
+<p>Catalyst is in active development as a new implementation, informed by the nearly complete WisTex Planner application that I continue to use internally.</p>
+<p>The Catalyst database schema is nearly complete, with further refinements planned. The application components and APIs are being rewritten, with capabilities to be introduced incrementally.</p>
+</div></div></section>
+</div></div>
+<footer class="footer footer-transparent d-print-none"><div class="container-xl"><div class="row align-items-center"><div class="col-auto text-secondary">Scott M. Stolz · HTML mockup</div><div class="col-auto ms-auto"><a href="./index.html">Home</a></div></div></div></footer>
+</main></div>
+<script src="https://cdn.jsdelivr.net/npm/@tabler/core@1.4.0/dist/js/tabler.min.js"></script><script src="./site.js"></script>
+</body></html>
