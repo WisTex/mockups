@@ -7,3 +7,14 @@
 .navbar-brand { white-space: nowrap; }
 @media (min-width: 768px) { .page-body { padding-top: 2rem; } }
 @media (max-width: 767.98px) { .intro .display-5 { font-size: 2.2rem; } }
+
+/* Readable content-page layout adapted from Tabler's License example. */
+.content-page { max-width: 960px; margin: 0 auto 2rem; }
+.content-page .card-body { padding: clamp(1.25rem, 3vw, 2.5rem); }
+.prose { font-size: 1rem; line-height: 1.75; }
+.prose p { max-width: 80ch; margin-bottom: 1rem; }
+.prose h1 { margin-top: 0; }
+.prose h2 { border-top: 1px solid var(--tblr-border-color); padding-top: 1.4rem; }
+.prose h2:first-child { border-top: 0; padding-top: 0; }
+.prose h3 { line-height: 1.35; }
+.prose p > em:only-child { color: var(--tblr-secondary); }
