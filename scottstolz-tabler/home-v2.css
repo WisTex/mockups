@@ -1,0 +1,11 @@
+/* Alternative homepage design only. Original index.html and site.css remain unchanged. */
+.home-hero { background: linear-gradient(125deg, rgba(32,107,196,.10), rgba(32,107,196,.025) 60%, rgba(42,171,155,.10)); border: 1px solid var(--tblr-border-color); }
+.home-hero h1 { max-width: 19ch; line-height: 1.13; }
+.home-hero .lead { max-width: 62ch; }
+.home-intro { max-width: 85ch; line-height: 1.75; padding: .25rem .5rem; }
+.home-focus { background: var(--tblr-bg-surface-secondary, var(--tblr-bg-surface)); }
+.home-focus-card { border-color: var(--tblr-border-color); transition: transform .18s ease, box-shadow .18s ease; }
+.home-focus-card:hover { transform: translateY(-2px); box-shadow: var(--tblr-shadow-card); }
+.home-icon { display: inline-flex; width: 2.6rem; height: 2.6rem; border-radius: .65rem; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: 700; background: rgba(32,107,196,.12); color: var(--tblr-primary); }
+@media (prefers-reduced-motion: reduce) { .home-focus-card { transition: none; } .home-focus-card:hover { transform: none; } }
+@media (max-width: 767.98px) { .home-hero { padding: 1.5rem !important; } .home-hero h1 { font-size: 2.15rem; } }
