@@ -1,25 +1,35 @@
-# ScottStolz.com — Tabler HTML mockup
+# ScottStolz.com — Tabler HTML mockups
 
 ## Workflow
 
-1. Develop and approve working standalone HTML pages in **WisTex/mockups**.
-2. Translate the approved HTML into a reusable **Hubzilla content-oriented theme**.
-3. Keep **WisTex/tabler** as the upstream design-system source and **Neuhub Tab** as the existing application/sidebar-oriented theme.
+1. Develop and test the working HTML site in **WisTex/mockups**.
+2. Refine layouts, copy and navigation in ordinary HTML.
+3. Adapt the approved HTML into a reusable Hubzilla content theme.
 
-## Layout basis
+The layout takes its content-page cues from `WisTex/tabler/preview/pages/license.astro`, replacing the dashboard/sidebar pattern with horizontal navigation. **Neuhub Tab** remains the existing application-oriented theme; this is a separate content-oriented direction.
 
-The page structure follows the Tabler **License** preview example in `WisTex/tabler` (`preview/pages/license.astro`): a standard page shell, responsive content container, and content cards. Unlike the License page's two-column license/sidebar arrangement, this mockup uses a **horizontal navbar**, three current-work content cards, and a short background/contact row. It is not a dashboard.
+## Pages
 
-## Files
+- `index.html` — homepage
+- `projects.html` — approved projects overview
+- `catalyst.html` — approved WisTex Catalyst project page
+- `kims.html` — approved WisTex KIMS project page
+- `cms.html` — approved WisTex CMS project page
+- `experience.html` — approved Professional Experience page
+- `contact.html` — basic contact page (contact address agreed; Hubzilla channel link pending)
 
-- `index.html`: working homepage prototype, using the accepted ScottStolz.com homepage copy.
-- `site.css`: local visual adjustments.
-- `site.js`: mockup light/dark theme toggle.
+Shared `site.css` and `site.js` provide layout refinements and mockup-only theme switching.
 
-The navigation links to `projects.html`, `experience.html`, and `contact.html` are **planned pages** and are not implemented yet. The Hubzilla channel URL is a placeholder. No content is deployed.
+## Testing
 
-The mockup currently loads a pinned Tabler CDN release for convenience. When converting to a Hubzilla theme, use locally packaged/build-pinned assets derived from `WisTex/tabler`; keep upstream changes separate from site-specific theme overrides.
+Open `index.html` in a browser, or serve this folder using any local static web server. All internal page links work locally. The Hubzilla channel URL is deliberately not invented; it remains a placeholder on the homepage and explanatory text on the contact page.
+
+The HTML currently references pinned Tabler CDN assets and therefore needs an internet connection. Before Hubzilla conversion, use locally built assets from `WisTex/tabler`.
+
+## Source and editorial boundaries
+
+Project and Professional Experience content was copied from the approved public-copy sections of the private WisTex Strategy working branch, excluding internal notes. The homepage follows the accepted working draft and may change during layout testing. The Contact page is a simple new mockup and has not been separately reviewed. No Principles page, About page, or article feed is included.
 
 ## Status
 
-Initial HTML mockup for review, not an approved final design.
+HTML mockups committed for user testing and modification; not deployed or converted to Hubzilla.
