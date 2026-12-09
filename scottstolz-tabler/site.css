@@ -1,0 +1,9 @@
+/* Site-level adjustments; keep upstream Tabler styles separate. */
+:root { --site-reading-width: 76rem; }
+.page-body { padding-top: 1.5rem; }
+.intro { max-width: 68rem; }
+.intro p:not(.lead) { max-width: 75ch; }
+.card-title { line-height: 1.35; }
+.navbar-brand { white-space: nowrap; }
+@media (min-width: 768px) { .page-body { padding-top: 2rem; } }
+@media (max-width: 767.98px) { .intro .display-5 { font-size: 2.2rem; } }
